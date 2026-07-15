@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+/* Tailwind v4 dropped the default button cursor; restore the pointer. */
+button:not(:disabled),
+a[href] {
+  cursor: pointer;
+}
